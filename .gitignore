@@ -1,0 +1,25 @@
+# Local build outputs
+/colorful-fan-gui
+/tuxedo-fanctl
+/skyfd-fan-vitalsd
+
+# Local runtime config
+/colorful-fan-gui.ini
+
+# Kernel module build outputs
+*.ko
+*.o
+*.mod
+*.mod.c
+*.cmd
+*.o.d
+Module.symvers
+modules.order
+.tmp_versions/
+
+# Editor and local cache noise
+.DS_Store
+*~
+*.swp
+*.swo
+

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Skyfd fan V2.18
+Comment=Skyfd fan controller
+Exec=pkexec env DISPLAY=:0 XAUTHORITY=/home/skyfd/.Xauthority WAYLAND_DISPLAY=wayland-0 XDG_RUNTIME_DIR=/run/user/1000 /home/skyfd/fan/colorful-fan-gui
+Icon=/home/skyfd/fan/logo.png
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=fan;skyfd;colorful;clevo;tuxedo;
+StartupNotify=true
